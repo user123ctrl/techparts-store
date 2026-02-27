@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="متجر TechParts - أفضل متجر لبيع قطع غيار الكمبيوتر واللابتوب في الوطن العربي">
+    <meta name="keywords" content="قطع غيار كمبيوتر, كروت شاشة, معالجات, رامات, SSD, HDD, لوحات أم">
+    <meta name="author" content="TechParts">
+    <meta property="og:title" content="TechParts - متجر قطع غيار الكمبيوتر">
+    <meta property="og:description" content="أفضل الأسعار على قطع الغيار الأصلية">
+    <title>TechParts | متجر قطع غيار الكمبيوتر</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-microchip"></i>
+                <span>TechParts</span>
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">الرئيسية</a></li>
+                <li><a href="#products">المتجر</a></li>
+                <li><a href="#features">مميزاتنا</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+            
+            <div class="nav-icons">
+                <button class="cart-btn" id="cartBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- البانر الترحيبي -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1>أفضل قطع غيار الكمبيوتر</h1>
+            <p>اكتشف مجموعتنا الواسعة من المكونات الأصلية بأفضل الأسعار</p>
+            <a href="#products" class="btn btn-primary">
+                <i class="fas fa-shopping-bag"></i>
+                تسوق الآن
+            </a>
+        </div>
+        <div class="hero-overlay"></div>
+    </header>
+
+    <!-- أقسام المنتجات -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2 class="section-title">تصفح حسب القسم</h2>
+            <div class="categories-grid">
+                <div class="category-card" data-category="gpu">
+                    <i class="fas fa-desktop"></i>
+                    <h3>كروت الشاشة</h3>
+                </div>
+                <div class="category-card" data-category="cpu">
+                    <i class="fas fa-microchip"></i>
+                    <h3>المعالجات</h3>
+                </div>
+                <div class="category-card" data-category="motherboard">
+                    <i class="fas fa-server"></i>
+                    <h3>اللوحات الأم</h3>
+                </div>
+                <div class="category-card" data-category="ram">
+                    <i class="fas fa-memory"></i>
+                    <h3>الرامات</h3>
+                </div>
+                <div class="category-card" data-category="storage">
+                    <i class="fas fa-hdd"></i>
+                    <h3>التخزين</h3>
+                </div>
+                <div class="category-card" data-category="psu">
+                    <i class="fas fa-plug"></i>
+                    <h3>مزودات الطاقة</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المنتجات -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">منتجاتنا</h2>
+            
+            <!-- أدوات التصفية -->
+            <div class="filters">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="ابحث عن منتج...">
+                </div>
+                
+                <div class="filter-group">
+                    <select id="categoryFilter">
+                        <option value="all">جميع الأقسام</option>
+                        <option value="gpu">كروت الشاشة</option>
+                        <option value="cpu">المعالجات</option>
+                        <option value="motherboard">اللوحات الأم</option>
+                        <option value="ram">الرامات</option>
+                        <option value="storage">التخزين</option>
+                        <option value="psu">مزودات الطاقة</option>
+                    </select>
+                    
+                    <select id="priceFilter">
+                        <option value="all">جميع الأسعار</option>
+                        <option value="0-1000">أقل من 1000 ريال</option>
+                        <option value="1000-3000">1000 - 3000 ريال</option>
+                        <option value="3000-5000">3000 - 5000 ريال</option>
+                        <option value="5000+">أكثر من 5000 ريال</option>
+                    </select>
+                </div>
+            </div>
+            
+            <!-- شبكة المنتجات -->
+            <div class="products-grid" id="productsGrid">
+                <!-- سيتم ملؤها بالـ JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المميزات -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">لماذا تختارنا؟</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>شحن سريع</h3>
+                    <p>توصيل خلال 24-48 ساعة لجميع المدن</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>ضمان أصلي</h3>
+                    <p>جميع المنتجات أصلية 100% مع ضمان الوكيل</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-undo"></i>
+                    <h3>إرجاع سهل</h3>
+                    <p>سياسة إرجاع مرنة خلال 14 يوم</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-headset"></i>
+                    <h3>دعم فني</h3>
+                    <p>فريق متخصص لمساعدتك في الاختيار</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>TechParts</h3>
+                    <p>وجهتك الأولى لقطع غيار الكمبيوتر الأصلية في الوطن العربي</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#products">المتجر</a></li>
+                        <li><a href="#features">مميزاتنا</a></li>
+                        <li><a href="#">عن المتجر</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>تواصل معنا</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> 9200XXXXX</li>
+                        <li><i class="fas fa-envelope"></i> info@techparts.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechParts. جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- نافذة السلة المنبثقة -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>سلة المشتريات</h2>
+                <button class="close-cart" id="closeCart">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <!-- سيتم ملؤها بالـ JavaScript -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>المجموع:</span>
+                    <span id="cartTotal">0 ريال</span>
+                </div>
+                <button class="btn btn-primary btn-block" id="checkoutBtn">
+                    إتمام الشراء
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
